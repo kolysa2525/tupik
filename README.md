@@ -1,2 +1,2 @@
-# TV-Translator-AI
+# TV-T
 Translation tv
