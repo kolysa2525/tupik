@@ -1,4 +1,4 @@
-ithub/workflows/build.yml
+.github/workflows/build.yml
 name: Build TV Translator AI
 
 on:
@@ -44,3 +44,5 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
+          name: TV-Translator-AI
+          path: TVTranslatorAI/app/build/outputs/apk/debug/app-debug.apk
